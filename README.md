@@ -31,7 +31,7 @@ python -m ntl --runs runs/local cv --config configs/candidate.yaml
 
 Для первого прогона возьми [базовый CPU-ноутбук](notebooks/name_that_llm_cpu.ipynb). Импортируй его в Kaggle, подключи данные соревнования, выбери CPU и выключи интернет. Запусти все ячейки через **Save Version**. Ноутбук запишет и проверит `/kaggle/working/submission.parquet` со столбцами `id` и `model`. После успешного прогона отправь этот файл через **Submit to competition**.
 
-Чтобы собрать вариант с результатом **0,391**, сначала подготовь официальные данные по инструкции выше. Скачай именно версию 9 внешнего набора и укажи путь к ZIP или распакованной папке. [prvsiyan v9 на Kaggle](https://www.kaggle.com/datasets/prvsiyan/prvsiyans-extended-name-that-llm-dataset/versions/9)
+Чтобы собрать вариант с результатом **0,391**, сначала подготовь официальные данные по инструкции выше. Скачай именно версию 9 внешнего набора и укажи путь к ZIP или распакованной папке. Эти две команды рассчитаны на Windows. Сборщик сверяет контрольную сумму CSV с исходным прогоном, где использовались переводы строк CRLF. [prvsiyan v9 на Kaggle](https://www.kaggle.com/datasets/prvsiyan/prvsiyans-extended-name-that-llm-dataset/versions/9)
 
 ```bash
 python -m ntl.external path/to/prvsiyan-v9.zip
