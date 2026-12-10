@@ -1,0 +1,52 @@
+# Python, инструменты и локальные окружения
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+pytest-cache-files-*/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Локальные настройки и ключи
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle/
+
+# Данные, модели, архивы и временные файлы
+/data/
+/artifacts/
+*.zip
+*.parquet
+*.joblib
+*.tmp
+/.catboost-wheels/
+/catboost_info/
+/.ntl-*/
+/verify-*/
+
+# Сборки ноутбуков со встроенными данными или предсказаниями
+/notebooks/_residual_template.ipynb
+/notebooks/ntl_catboost_validation.ipynb
+/notebooks/ntl_clean_pool_validation.ipynb
+/notebooks/ntl_prompt_residual.ipynb
+/notebooks/ntl_weighted_v9.ipynb
+
+# В Git остаются журнал и сводные метрики экспериментов
+/runs/**
+!/runs/*/
+!/runs/status.md
+!/runs/experiments.csv
+!/runs/*/metrics.json
+!/runs/cpu_sweep/results.json
+!/runs/cpu_sweep/mixtures.json
+/runs/local/

@@ -1,0 +1,109 @@
+{
+  "baseline": 0.38477668845315904,
+  "primary_weight": 0.35,
+  "pairs": [
+    [
+      "gemini-3.7-flash",
+      "gemini-3.8-flash"
+    ],
+    [
+      "glm-5.3",
+      "glm-5.3-flash"
+    ],
+    [
+      "gpt-5.6-luna",
+      "gpt-5.6-sol"
+    ]
+  ],
+  "external_rows": 1506,
+  "candidates": {
+    "primary": {
+      "overall": 0.38292483660130716,
+      "folds": {
+        "0": 0.36685823754789276,
+        "1": 0.34444444444444444,
+        "2": 0.4037037037037037,
+        "3": 0.4166666666666667
+      },
+      "covered_by_pair": {
+        "gemini-3.7-flash vs gemini-3.8-flash": 164,
+        "glm-5.3 vs glm-5.3-flash": 51,
+        "gpt-5.6-luna vs gpt-5.6-sol": 78
+      },
+      "net_gain": {
+        "candidate_minus_control": -0.0018518518518518521,
+        "prompt_bootstrap_95": [
+          -0.005555555555555556,
+          0.0018518518518518515
+        ],
+        "valid_bootstrap_samples": 1000
+      }
+    },
+    "strict_20": {
+      "overall": 0.38709150326797387,
+      "folds": {
+        "0": 0.3687100893997446,
+        "1": 0.34444444444444444,
+        "2": 0.41111111111111115,
+        "3": 0.4240740740740741
+      },
+      "covered_by_pair": {
+        "gemini-3.7-flash vs gemini-3.8-flash": 164,
+        "glm-5.3 vs glm-5.3-flash": 51,
+        "gpt-5.6-luna vs gpt-5.6-sol": 78
+      },
+      "net_gain": {
+        "candidate_minus_control": 0.0023148148148148147,
+        "prompt_bootstrap_95": [
+          0.0,
+          0.005092592592592593
+        ],
+        "valid_bootstrap_samples": 1000
+      }
+    },
+    "strict_60": {
+      "overall": 0.3833877995642701,
+      "folds": {
+        "0": 0.36130268199233717,
+        "1": 0.35,
+        "2": 0.4037037037037037,
+        "3": 0.4185185185185185
+      },
+      "covered_by_pair": {
+        "gemini-3.7-flash vs gemini-3.8-flash": 164,
+        "glm-5.3 vs glm-5.3-flash": 51,
+        "gpt-5.6-luna vs gpt-5.6-sol": 78
+      },
+      "net_gain": {
+        "candidate_minus_control": -0.0013888888888888898,
+        "prompt_bootstrap_95": [
+          -0.006481481481481481,
+          0.003240740740740741
+        ],
+        "valid_bootstrap_samples": 1000
+      }
+    },
+    "top3_35": {
+      "overall": 0.384780578898226,
+      "folds": {
+        "0": 0.363154533844189,
+        "1": 0.34444444444444444,
+        "2": 0.40555555555555556,
+        "3": 0.4259259259259259
+      },
+      "covered_by_pair": {
+        "gemini-3.7-flash vs gemini-3.8-flash": 236,
+        "glm-5.3 vs glm-5.3-flash": 101,
+        "gpt-5.6-luna vs gpt-5.6-sol": 150
+      },
+      "net_gain": {
+        "candidate_minus_control": 3.8904450669154485e-06,
+        "prompt_bootstrap_95": [
+          -0.00462962962962963,
+          0.00462962962962963
+        ],
+        "valid_bootstrap_samples": 1000
+      }
+    }
+  }
+}

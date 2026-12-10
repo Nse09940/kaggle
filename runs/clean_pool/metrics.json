@@ -1,0 +1,25 @@
+{
+  "control_ba": 0.38477668845315904,
+  "delta": -0.030929038281979515,
+  "exploratory_half_pool_ba": 0.3695728291316527,
+  "fold_deltas": {
+    "0": -0.031226053639846707,
+    "1": -0.011111111111111072,
+    "2": -0.02407407407407408,
+    "3": -0.05740740740740735
+  },
+  "pool_ba": 0.3288398692810458,
+  "pool_rows": 3128,
+  "pool_rows_by_model": {
+    "claude-fable-5": 1000,
+    "claude-opus-5": 362,
+    "claude-sonnet-5": 500,
+    "gemini-3.7-flash": 766,
+    "gemini-3.8-flash": 500
+  },
+  "pool_unique_prompt_groups": 2375,
+  "primary_blend_ba": 0.35384765017117953,
+  "primary_pool_weight": 0.75,
+  "runtime_seconds": 150.52922610900004,
+  "log": "https://www.kaggle.com/code/sadsdfsdf/notebook6257bc5050/log?scriptVersionId=379089486"
+}
